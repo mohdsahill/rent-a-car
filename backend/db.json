@@ -1,0 +1,71 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "name": "Toyota Fortuner",
+      "brand": "Toyota",
+      "price": 4000,
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "seats": 7,
+      "image": "https://img.gaadicdn.com/images/carexteriorimages/930x620/Toyota/Fortuner/10904/1755075007369/front-view-118.jpg",
+      "description": "Comfortable and powerful SUV for family trips."
+    },
+    {
+      "id": "2",
+      "name": "Swift",
+      "brand": "Maruti Suzuki",
+      "price": 1500,
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "seats": 5,
+      "image": "https://imgd.aeplcdn.com/1920x1080/n/cw/ec/159099/swift-exterior-right-front-three-quarter-31.png?isig=0&q=80&q=80",
+      "description": "Compact and economical car for city travel."
+    },
+    {
+      "id": "3",
+      "name": "Hyundai Creta",
+      "brand": "Hyundai",
+      "price": 2500,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "seats": 5,
+      "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Creta/8667/1793256627889/front-left-side-47.jpg",
+      "description": "Stylish SUV with comfortable interiors."
+    },
+    {
+  "id": "4",
+  "name": "Honda City",
+  "brand": "Honda",
+  "price": 2000,
+  "fuel": "Petrol",
+  "transmission": "Manual",
+  "seats": 5,
+  "image": "https://www.hondacarindia.com/_next/image?url=https%3A%2F%2Fwww.hondacarindia.com%2Fweb-data%2Fmodels%2F2026%2FhondaCity%2FBookingImage%2FMobile%2FCITY_EHEV_RED_01_mob_01.jpg&w=3840&q=75",
+  "description": "Comfortable sedan for city and long drives."
+},
+{
+  "id": "5",
+  "name": "Kia Seltos",
+  "brand": "Kia",
+  "price": 2800,
+  "fuel": "Diesel",
+  "transmission": "Automatic",
+  "seats": 5,
+  "image": "https://imgd.aeplcdn.com/1056x594/n/jeqddib_1893741.avif?q=80",
+  "description": "Stylish SUV with modern features."
+},
+{
+  "id": "6",
+  "name": "Tata Nexon",
+  "brand": "Tata",
+  "price": 1800,
+  "fuel": "Petrol",
+  "transmission": "Manual",
+  "seats": 5,
+  "image": "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Nexon/11115/1779101151711/front-left-side-47.jpg",
+  "description": "Compact SUV suitable for everyday travel."
+}
+  ],
+  "bookings": []
+}
